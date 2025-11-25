@@ -1,0 +1,6 @@
+@HackathonTest_HostAddress = http://localhost:5072
+
+GET {{HackathonTest_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
